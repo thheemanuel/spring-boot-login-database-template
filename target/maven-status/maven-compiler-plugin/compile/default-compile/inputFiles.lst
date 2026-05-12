@@ -1,0 +1,16 @@
+/Users/theodorgyllner/Prog Projekt/Java/movementmonitor/test/src/main/java/com/auth/test/TestApplication.java
+/Users/theodorgyllner/Prog Projekt/Java/movementmonitor/test/src/main/java/com/auth/test/appuser/AppUser.java
+/Users/theodorgyllner/Prog Projekt/Java/movementmonitor/test/src/main/java/com/auth/test/appuser/AppUserRepository.java
+/Users/theodorgyllner/Prog Projekt/Java/movementmonitor/test/src/main/java/com/auth/test/appuser/AppUserRole.java
+/Users/theodorgyllner/Prog Projekt/Java/movementmonitor/test/src/main/java/com/auth/test/appuser/AppUserService.java
+/Users/theodorgyllner/Prog Projekt/Java/movementmonitor/test/src/main/java/com/auth/test/email/EmailSender.java
+/Users/theodorgyllner/Prog Projekt/Java/movementmonitor/test/src/main/java/com/auth/test/email/EmailService.java
+/Users/theodorgyllner/Prog Projekt/Java/movementmonitor/test/src/main/java/com/auth/test/registration/EmailValidator.java
+/Users/theodorgyllner/Prog Projekt/Java/movementmonitor/test/src/main/java/com/auth/test/registration/RegistrationController.java
+/Users/theodorgyllner/Prog Projekt/Java/movementmonitor/test/src/main/java/com/auth/test/registration/RegistrationRequest.java
+/Users/theodorgyllner/Prog Projekt/Java/movementmonitor/test/src/main/java/com/auth/test/registration/RegistrationService.java
+/Users/theodorgyllner/Prog Projekt/Java/movementmonitor/test/src/main/java/com/auth/test/registration/token/ConfirmationToken.java
+/Users/theodorgyllner/Prog Projekt/Java/movementmonitor/test/src/main/java/com/auth/test/registration/token/ConfirmationTokenRepository.java
+/Users/theodorgyllner/Prog Projekt/Java/movementmonitor/test/src/main/java/com/auth/test/registration/token/ConfirmationTokenService.java
+/Users/theodorgyllner/Prog Projekt/Java/movementmonitor/test/src/main/java/com/auth/test/security/PasswordConfig.java
+/Users/theodorgyllner/Prog Projekt/Java/movementmonitor/test/src/main/java/com/auth/test/security/config/WebSecurityConfig.java

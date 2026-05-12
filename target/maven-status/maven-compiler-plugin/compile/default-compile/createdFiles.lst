@@ -1,0 +1,11 @@
+com/auth/test/TestApplication.class
+com/auth/test/registration/RegistrationController.class
+com/auth/test/security/config/WebSecurityConfig.class
+com/auth/test/registration/EmailValidator.class
+com/auth/test/appuser/AppUserRepository.class
+com/auth/test/registration/RegistrationRequest.class
+com/auth/test/registration/RegistrationService.class
+com/auth/test/appuser/AppUser.class
+com/auth/test/appuser/AppUserRole.class
+com/auth/test/security/PasswordConfig.class
+com/auth/test/appuser/AppUserService.class

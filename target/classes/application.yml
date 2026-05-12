@@ -1,0 +1,35 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/registration
+    username: theodorgyllner
+    password: your_password_here
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop #denna rad är det som gör att uppgifter raderas från databasen när applikationen startas om.
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+    logging:
+      level:
+        org.springframework.security: TRACE
+
+  mail:
+    host: localhost
+    port: 1025
+    username: hello
+    password: hello
+
+    properties:
+      mail:
+        smtp:
+          ssl:
+            trust: "*"
+          auth: true
+          starttls:
+            enable: true
+          connectiontimeout: 5000
+          timeout: 3000
+          writetimeout: 5000
